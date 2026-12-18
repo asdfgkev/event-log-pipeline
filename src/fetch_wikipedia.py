@@ -11,5 +11,6 @@ def fetch_daily_views(title, start, end):
     response.raise_for_status()
     return response.json()["items"]
 
-items = fetch_daily_views("AI_agent", "20261101", "20261206")
-print(len(items), items[0])
+if __name__ == "__main__":
+    items = fetch_daily_views("Cryptography", "20261101", "20261130")
+    print(len(items), items[0])
