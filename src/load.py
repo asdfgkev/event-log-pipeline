@@ -3,7 +3,7 @@ from datetime import datetime, timezone
 from db import create_tables, get_connection
 from fetch_wikipedia import fetch_daily_views
 
-TOPICS = ["Cryptography", "AI_Agent", "Agent_harness"]  # your exact article titles
+TOPICS = ["Cryptography", "Machine_learning", "Agent_harness"]  # your exact article titles
 
 def to_row(item, fetched_at):
     view_date = datetime.strptime(item["timestamp"][:8], "%Y%m%d").date().isoformat()
